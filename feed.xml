@@ -14,6 +14,15 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第29期 | 迭代规划与需求优先级排序</title>
+      <description>双周排期会高频英语：backlog 需求池、velocity 开发速率、consensus、delegate、stagger，以及 stack rank、scope creep、on the back burner、keep the momentum going、lock the scope 五个排期会地道表达。</description>
+      <guid isPermaLink="false">https://ceciliaccccc.github.io/english-morning/ep/29-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://ceciliaccccc.github.io/english-morning/audio/2026-11-30-ep29.mp3" length="7154928" type="audio/mpeg"/>
+      <itunes:duration>19:52</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+    </item>
+    <item>
       <title>第28期 | 竞品分析（Competitive Analysis）</title>
       <description>周度小测回顾第25-27期；竞品分析场景：competitor / benchmark / differentiation，重点表达 keep tabs on、set...apart、lose ground to、close the gap、play catch-up；复习 run it past legal 与 err on the side of caution。</description>
       <guid isPermaLink="false">https://ceciliaccccc.github.io/english-morning/ep/28-2026-11-27</guid>
