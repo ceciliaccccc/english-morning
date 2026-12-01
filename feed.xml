@@ -14,6 +14,15 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第30期 | 健身房健身</title>
+      <description>生活英语：办健身卡与教练沟通。新词：membership, treadmill, reps, stretch, locker；表达：sign up for, get in shape, warm up / cool down, push yourself, work up a sweat</description>
+      <guid isPermaLink="false">https://ceciliaccccc.github.io/english-morning/ep/30-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://ceciliaccccc.github.io/english-morning/audio/2026-12-01-ep30.mp3" length="6047280" type="audio/mpeg"/>
+      <itunes:duration>16:47</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+    </item>
+    <item>
       <title>第29期 | 迭代规划与需求优先级排序</title>
       <description>双周排期会高频英语：backlog 需求池、velocity 开发速率、consensus、delegate、stagger，以及 stack rank、scope creep、on the back burner、keep the momentum going、lock the scope 五个排期会地道表达。</description>
       <guid isPermaLink="false">https://ceciliaccccc.github.io/english-morning/ep/29-2026-11-30</guid>
